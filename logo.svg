@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+  <title id="title">Xelthorne Research logo</title>
+  <desc id="desc">Xelthorne Research wordmark with a geometric X monogram.</desc>
+  <g transform="translate(50 50)">
+    <rect width="400" height="400" rx="88" fill="#101318"/>
+    <circle cx="200" cy="200" r="136" fill="none" stroke="#F2F5F7" stroke-opacity="0.07" stroke-width="5"/>
+    <path d="M84 84H162L316 316H238Z" fill="#48C0C7"/>
+    <path d="M316 84H238L84 316H162Z" fill="#F2F5F7"/>
+    <circle cx="84" cy="84" r="13" fill="#48C0C7"/>
+    <circle cx="316" cy="84" r="13" fill="#F2F5F7"/>
+    <circle cx="316" cy="316" r="13" fill="#D84A4A"/>
+    <circle cx="84" cy="316" r="13" fill="#F2F5F7"/>
+    <circle cx="200" cy="200" r="23" fill="#101318" stroke="#48C0C7" stroke-width="7"/>
+  </g>
+  <text x="505" y="274" fill="#101318" font-family="Inter, Arial, Helvetica, sans-serif" font-size="132" font-weight="700" letter-spacing="4">XELTHORNE</text>
+  <line x1="510" y1="314" x2="1410" y2="314" stroke="#48C0C7" stroke-width="8"/>
+  <text x="510" y="384" fill="#5D6670" font-family="Inter, Arial, Helvetica, sans-serif" font-size="42" font-weight="600" letter-spacing="18">RESEARCH</text>
+  <rect x="510" y="314" width="118" height="8" fill="#D84A4A"/>
+</svg>
